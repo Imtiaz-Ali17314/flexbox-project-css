@@ -33,3 +33,4 @@ Since this is a simple static project, no complex setup or server is required.
 ## 👤 Author
 
 Made by Imtiaz Ali
+
